@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8081/api/employees";
+const BASE_URL = `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:8081'}/api/employees`;
 
 const EmployeeService = {
   getAll: () => axios.get(BASE_URL),
